@@ -4,7 +4,7 @@
 
 package:
   name: r-ghql
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: ca9a75da35d32f450a2bfc8929cf69af51896d4d130ea15877476610246f1e88
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
